@@ -39,6 +39,7 @@ form.addEventListener('submit', event => {
   const url = new URL('https://wa.me/' + phone);
   url.searchParams.set('text', `Hola, soy ${name}. Vi su web y quiero consultar por un trabajo.\nZona: ${area}\nConsulta: ${message}`);
   notice.textContent = 'Abrimos WhatsApp con tu consulta preparada. Todavía tenés que enviarla allí.';
+  window.SiteConversions?.formSubmitted(form, 'whatsapp_handoff');
   window.location.assign(url.href);
 });
 // Sin JS o con script ausente: campos deshabilitados, sin nombres serializables,
