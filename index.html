@@ -15,7 +15,7 @@
   <meta property="og:image:alt" content="Detalle de vigas de madera y cubierta de tejas">
   <meta name="theme-color" content="#252d29">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://us-assets.i.posthog.com; style-src 'self'; img-src 'self'; connect-src https://us.i.posthog.com https://us-assets.i.posthog.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://us-assets.i.posthog.com; style-src 'self' 'sha256-0UTdQQPIi9W1NsjF3rhlPKtu2y5b1z1hkm1lnjxnB3k='; img-src 'self'; connect-src https://us.i.posthog.com https://us-assets.i.posthog.com; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Techista zinguero Olivos | Techos y trabajos en madera</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="demo-base.css">
@@ -25,6 +25,26 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"RoofingContractor","@id":"https://techista-zinguero-olivos.com/#business","name":"Techista Zinguero Olivos","url":"https://techista-zinguero-olivos.com/","telephone":"+5491157949291","description":"Techos, zinguería y trabajos en madera en Olivos, CABA y alrededores."}</script>
   <link rel="stylesheet" href="./site-analytics.css">
   <script src="./site-analytics.js" defer></script>
+<style id="tw3-ux-20261224">/* Contacto móvil rápido: enlaces directos, sin dependencias. */
+.tw3-urgent-contact{display:none}
+@media(max-width:767px){
+  html{scroll-padding-bottom:calc(86px + env(safe-area-inset-bottom, 0px))}
+  body{padding-bottom:calc(84px + env(safe-area-inset-bottom, 0px))}
+  .floating-contact,.mobile-cta,.whatsapp-float{display:none!important}
+  .tw3-urgent-contact{position:fixed;inset-inline:12px;bottom:calc(10px + env(safe-area-inset-bottom, 0px));z-index:35;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-radius:16px;box-shadow:0 6px 24px rgba(0,0,0,.22);font-family:inherit;align-items:stretch;isolation:isolate}
+  .tw3-urgent-contact>a{display:flex;align-items:center;justify-content:center;min-height:56px;min-width:0;padding:8px 5px;color:#fff;text-align:center;font-size:clamp(12px,3.65vw,15px);line-height:1.3;font-weight:750;text-decoration:none;white-space:nowrap;touch-action:manipulation;transition:filter 160ms ease-out}
+  .tw3-urgent-contact>.tw3-urgent-call{background:#1a1a1a;border-radius:16px 0 0 16px}
+  .tw3-urgent-contact>.tw3-urgent-wa{background:#1b7565;border-radius:0 16px 16px 0}
+  .tw3-urgent-contact>a:active{filter:brightness(.85)}
+  .tw3-urgent-contact>a:focus-visible{outline:3px solid #fff;outline-offset:-5px}
+  body:has(:is(input,textarea,select):focus) .tw3-urgent-contact,body:has(:is(.menu-toggle,.header__burger)[aria-expanded="true"]) .tw3-urgent-contact{visibility:hidden;pointer-events:none}
+  .tw3-consent-panel:not([hidden]){position:static;inset:auto;max-width:none;width:calc(100% - 24px);margin:12px auto;box-shadow:none}
+}
+@media(prefers-reduced-motion:reduce){.tw3-urgent-contact>a{transition:none!important}}
+
+:where(a[href],button,input,select,textarea,summary):focus-visible{outline:3px solid #9a3412;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -49,7 +69,7 @@
       </div>
       <div class="hero-visual">
         <div class="image-outline" aria-hidden="true"></div>
-        <img class="hero-photo" src="assets/estructura-madera.jpg" width="720" height="960" fetchpriority="high" alt="Trabajo sobre una estructura nueva de madera junto a un techo de tejas">
+        <img decoding="async" class="hero-photo" src="assets/estructura-madera.jpg" width="720" height="960" fetchpriority="high" alt="Trabajo sobre una estructura nueva de madera junto a un techo de tejas">
         <span class="photo-index">01 / EN OBRA</span>
         <div class="photo-label"><span class="label-symbol" aria-hidden="true">↗︎</span><div><span>TRABAJO REAL</span><strong>De la estructura<br>a la terminación.</strong></div></div>
       </div>
@@ -90,5 +110,10 @@
 <footer><div class="wrap footer-inner"><a class="footer-brand" href="#inicio">TECHISTA ZINGUERO <strong>OLIVOS.</strong></a><p>Techos, zinguería y detalles en madera.</p><a href="#inicio">Volver arriba ↑</a></div></footer>
 <a class="floating-contact" href="https://wa.me/5491157949291?text=Hola%2C%20vi%20su%20web%20y%20quiero%20consultar." aria-label="Consultar por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.2A8 8 0 1 1 20 11.5Z"/><path d="M9 8c0 4 3 7 6 7l1-2-2-1-1 1-2-2 1-1-1-2Z"/></svg><span>Hablemos</span></a>
 <dialog id="visor" aria-labelledby="visor-caption"><button class="close-viewer" type="button" aria-label="Cerrar imagen">Cerrar ×</button><img id="visor-image" alt=""><p id="visor-caption"></p></dialog>
+
+  <nav class="tw3-urgent-contact" aria-label="Contacto rápido">
+    <a class="tw3-urgent-call" href="tel:+5491157949291" aria-label="Llamar al +54 9 11 5794-9291">+54 9 11 5794-9291</a>
+    <a class="tw3-urgent-wa" href="https://wa.me/5491157949291" target="_blank" rel="noopener noreferrer" aria-label="Abrir WhatsApp" data-cta-location="floating">WhatsApp</a>
+  </nav>
 </body>
 </html>
